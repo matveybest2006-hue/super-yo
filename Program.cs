@@ -26,6 +26,12 @@ namespace Задание_ConsoleBank1_22_ИТ_ШИРШИКОВ_МЕНЬШИКО�
             string temp;
             int countDays;
 
+            //Оформление консоли
+            Console.Title = "Банковская задача";
+            Console.ForegroundColor = ConsoleColor.Red;
+            Console.BackgroundColor = ConsoleColor.Green;
+            Console.Clear();
+
             //Ввод данных с клавиатуры
             Console.Write("Введите сумму вклада: ");    //Монитор
             temp = Console.ReadLine();    //клавиатура
@@ -36,6 +42,7 @@ namespace Задание_ConsoleBank1_22_ИТ_ШИРШИКОВ_МЕНЬШИКО�
             catch (Exception)
             {
                 //Обработка вохомжного сбоя
+                Console.ForegroundColor = ConsoleColor.Red;
                 Console.WriteLine("Вы ошиблись при вводе суммы счета. Приложение будет завершено");
                 Console.ReadKey();
                 return;   //Завершение приложения
